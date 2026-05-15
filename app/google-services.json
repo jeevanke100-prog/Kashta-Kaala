@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376199427978",
+    "project_id": "kashta-kala-f094b",
+    "storage_bucket": "kashta-kala-f094b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376199427978:android:27c4729262c28f2742ba73",
+        "android_client_info": {
+          "package_name": "com.example.security.kashtakaala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFxfmLdfJDWxdaxa485jGHP58PQCfaiKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
