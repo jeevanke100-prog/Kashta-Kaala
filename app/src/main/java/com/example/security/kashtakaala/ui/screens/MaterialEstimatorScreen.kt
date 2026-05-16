@@ -69,15 +69,20 @@ fun MaterialEstimatorScreen(navController: NavController, initialDesignId: Strin
             )
         }
     ) { padding ->
-        Column(
+        val scrollState = rememberScrollState()
+        Box(
             modifier = Modifier
                 .fillMaxSize()
                 .background(Color(0xFF121212))
-                .verticalScroll(rememberScrollState())
-                .padding(padding)
-                .padding(24.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(padding)
+                    .padding(24.dp)
+                    .verticalScroll(scrollState),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
             if (initialDesignId != null) {
                 Card(
                     modifier = Modifier.fillMaxWidth(),
@@ -234,6 +239,7 @@ fun MaterialEstimatorScreen(navController: NavController, initialDesignId: Strin
                         Text("Price Quote")
                     }
                 }
+            }
             }
         }
     }

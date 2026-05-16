@@ -108,10 +108,30 @@ The design catalog automatically refreshes with 10 new furniture images every da
 
 ## 📸 Screenshots
 
-<img width="478" height="840" alt="Screenshot 2026-05-16 001402" src="https://github.com/user-attachments/assets/ee9913fb-00a0-4d63-8bae-79a2293af8cf" />
-<img width="448" height="809" alt="Screenshot 2026-05-16 001425" src="https://github.com/user-attachments/assets/f93d946c-a3d7-4127-9ec2-095d2bcc2f3b" />
-<img width="466" height="833" alt="Screenshot 2026-05-16 001435" src="https://github.com/user-attachments/assets/a9e2274d-5be9-4a05-8a0e-11ad56679ebb" />
+### Home Screen
+- Clean dashboard with quick access to all features
+- Featured designs carousel
+- Professional carpenter tips
 
+### Design Catalog
+- Grid view of daily curated furniture designs
+- Category filters and search functionality
+- Favorite button for quick access
+
+### Material Estimator
+- Dimension input fields
+- Material selection dropdowns
+- Real-time cost calculations
+
+### Price Calculator
+- Item list with individual pricing
+- Total cost breakdown
+- Quote generation and sharing
+
+### Portfolio
+- Project gallery view
+- Add/edit project functionality
+- Client information management
 
 ## 🛠️ Technologies Used
 
@@ -125,3 +145,4 @@ The design catalog automatically refreshes with 10 new furniture images every da
 - **OkHttp** - HTTP client
 - **Coil** - Image loading
 - **Material Design 3** - UI components
+
